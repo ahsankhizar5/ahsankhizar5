@@ -2,7 +2,7 @@
 
 I build AI backends and Python systems that don't break quietly in production. I'm finishing my B.E. in Software Engineering at UET Taxila (FYP Grade A), and I've spent the past two years shipping FastAPI services, PyTorch models, and human-in-the-loop developer workflows.
 
-**[Portfolio: ahsankhizar.me](https://ahsankhizar.me)** Â· **[LinkedIn](https://www.linkedin.com/in/ahsankhizar5/)** Â· **[Hugging Face](https://huggingface.co/ahsankhizar)** Â· **[Kaggle](https://www.kaggle.com/ahsankhizar1)** Â· **[Email](mailto:ahsankhizar1075@gmail.com)**
+**[Portfolio: ahsankhizar.me](https://ahsankhizar.me)** Â· **[LinkedIn](https://www.linkedin.com/in/ahsankhizar/)** Â· **[Hugging Face](https://huggingface.co/ahsankhizar)** Â· **[Kaggle](https://www.kaggle.com/ahsankhizar1)** Â· **[Email](mailto:ahsankhizar1075@gmail.com)**
 
 ---
 
