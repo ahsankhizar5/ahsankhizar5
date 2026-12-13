@@ -2,7 +2,7 @@
 
 I build AI backends and Python systems that don't break quietly in production. I'm finishing my B.E. in Software Engineering at UET Taxila (FYP Grade A), and I've spent the past two years shipping FastAPI services, PyTorch models, and human-in-the-loop developer workflows.
 
-**[Portfolio: ahsankhizar.me](https://ahsankhizar.me)** Â· **[LinkedIn](https://www.linkedin.com/in/ahsankhizar/)** Â· **[Hugging Face](https://huggingface.co/ahsankhizar)** Â· **[Kaggle](https://www.kaggle.com/ahsankhizar1)** Â· **[Email](mailto:ahsankhizar1075@gmail.com)**
+**[Portfolio: ahsankhizar.me](https://ahsankhizar.me)** Â· **[LinkedIn](https://www.linkedin.com/in/ahsankhizar/)** Â· **[Hugging Face](https://huggingface.co/ahsankhizar)** Â· **[Kaggle](https://www.kaggle.com/ahsankhizar1)** Â· **[Email](mailto:contact.ahsankhizar@gmail.com)**
 
 ---
 
@@ -36,4 +36,4 @@ When I start an AI backend, I write the failure modes and typed schemas first so
 - **Backend & Data:** FastAPI, PostgreSQL, Docker, REST/Webhooks, pytest
 - **Frontend & Mobile:** Next.js, TypeScript, React, Flutter, Streamlit
 
-I'm open to **Applied AI Engineer** and **Python Backend (FastAPI)** roles (remote or Lahore) and scoped AI backend builds. You'll find all live demos on [ahsankhizar.me](https://ahsankhizar.me), or email me directly at [ahsankhizar1075@gmail.com](mailto:ahsankhizar1075@gmail.com).
+I'm open to **Applied AI Engineer** and **Python Backend (FastAPI)** roles (remote or Lahore) and scoped AI backend builds. You'll find all live demos on [ahsankhizar.me](https://ahsankhizar.me), or email me directly at [contact.ahsankhizar@gmail.com](mailto:contact.ahsankhizar@gmail.com).
