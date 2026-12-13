@@ -21,7 +21,7 @@
   </defs>
 
   <!-- Seamless full-bleed Sugar Violet (#9470DB) bottom band -->
-  <path d="M 0,0 L 900,0 L 900,398 Q 900,418 880,418 L 20,418 Q 0,418 0,398 Z" fill="#9470db"/>
+  <rect width="900" height="418" rx="22" fill="#9470db"/>,0 L 900,398 Q 900,418 880,418 L 20,418 Q 0,418 0,398 Z" fill="#9470db"/>
 
   <!-- 30% FOUNDATION: Crisp Vanilla Cream (#FFF5D9) stage matching About sheet! -->
   <rect x="28" y="12" width="844" height="378" rx="22" fill="#fff5d9"/>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="192" height="100" viewBox="0 0 192 100" role="img" aria-label="Email Me">
-  <rect width="192" height="100" fill="#9470db"/>
-  <rect x="8" y="6" width="156" height="82" rx="14" fill="#fff5d9"/>
+  <path d="M 0,0 L 170,0 Q 192,0 192,22 L 192,78 Q 192,100 170,100 L 0,100 Z" fill="#9470db"/>
+  <rect x="8" y="9" width="156" height="82" rx="14" fill="#fff5d9"/>
   <g transform="translate(70, 18)">
     
           <rect x="2" y="6" width="28" height="20" rx="4" fill="none" stroke="#23173d" stroke-width="2.2"/>

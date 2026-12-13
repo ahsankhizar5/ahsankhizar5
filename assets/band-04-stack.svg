@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="268" viewBox="0 0 900 268" role="img" aria-label="Core Stack">
-  <rect width="900" height="268" fill="#9470db"/>
-  <line x1="28" y1="8" x2="872" y2="8" stroke="#fff5d9" stroke-opacity="0.24" stroke-width="1"/>
+  <rect width="900" height="268" rx="22" fill="#9470db"/>
+  
   <text x="450" y="40" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="800" fill="#fff5d9" letter-spacing="0.02em">Core Stack</text>
   
   <rect x="28" y="58" width="156" height="86" rx="14" fill="#fff5d9"/>

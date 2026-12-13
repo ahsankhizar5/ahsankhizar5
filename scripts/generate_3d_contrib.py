@@ -203,7 +203,7 @@ def render_3d_svg(cal, out_path):
   </defs>
 
   <!-- Seamless full-bleed Sugar Violet (#9470DB) bottom band -->
-  <path d="M 0,0 L {W},0 L {W},{H-20} Q {W},{H} {W-20},{H} L 20,{H} Q 0,{H} 0,{H-20} Z" fill="#9470db"/>
+  <rect width="{W}" height="{H}" rx="22" fill="#9470db"/>
 
   <!-- 30% FOUNDATION: Crisp Vanilla Cream (#FFF5D9) stage matching About sheet! -->
   <rect x="28" y="12" width="{W-56}" height="{H-40}" rx="22" fill="#fff5d9"/>
