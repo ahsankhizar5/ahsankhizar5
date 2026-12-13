@@ -91,7 +91,7 @@
     <!-- Top clean masthead: pure Vanilla Cream text, zero black pill bg! -->
     <text x="32" y="34" class="brand-top">ahsankhizar5</text>
     <circle cx="122" cy="30" r="4" fill="#e72548"/>
-    <text x="868" y="34" text-anchor="end" class="top-cream-txt">Applied AI &amp; Python Backends · UET Taxila</text>
+    <text x="868" y="34" text-anchor="end" class="top-cream-txt">Applied AI &amp; Python Backends</text>
 
     <!-- 30% FOUNDATION: Colossal Vanilla Cream (#FFF5D9) wordmark BEHIND the 3D hands! -->
     <text x="450" y="256" text-anchor="middle" class="wordmark">ahsan</text>
