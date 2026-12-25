@@ -3,94 +3,204 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ahsan Khizar - Full-Stack Developer | 3D Graphics Engineer</title>
-    
-    <!-- SEO Meta Tags -->
-    <meta name="description" content="Ahsan Khizar - Full-Stack Developer specializing in 3D graphics, Next.js, Three.js, Flutter, Python, WebGL. Available for freelance and full-time opportunities.">
-    <meta name="keywords" content="full-stack developer, 3d graphics developer, threejs developer, nextjs developer, flutter developer, python developer, webgl developer, react developer, typescript developer, software engineer, ahsan khizar">
+    <title>Ahsan Khizar — Applied AI &amp; Python Backend Engineer</title>
+    <link rel="canonical" href="https://ahsankhizar.me" />
+
+    <!-- SEO & AEO Meta Tags -->
+    <meta name="description" content="Ahsan Khizar — Applied AI &amp; Python Backend Engineer specializing in FastAPI, PyTorch, LLM Agents, and MCP. Creator of VeriVox (0.497% EER), DocuSync, Open Video Studio, and Karobar Saathi.">
+    <meta name="keywords" content="Ahsan Khizar, Applied AI Engineer, Python Backend Engineer, FastAPI, PyTorch, LLM Agents, MCP, Model Context Protocol, VeriVox, DocuSync, Open Video Studio, Karobar Saathi, Audio Deepfake Detection, Machine Learning Engineer Pakistan">
     <meta name="author" content="Ahsan Khizar">
-    
-    <!-- Open Graph (for social media sharing) -->
-    <meta property="og:title" content="Ahsan Khizar - Full-Stack Developer">
-    <meta property="og:description" content="Full-Stack Developer specializing in 3D graphics, Next.js, Three.js, Flutter & Python">
-    <meta property="og:url" content="https://ahsankhizar5.github.io">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Ahsan Khizar — Applied AI &amp; Python Backend Engineer">
+    <meta property="og:description" content="Ship tested AI systems, not wrapper demos. FastAPI, PyTorch, LLM Agents &amp; MCP — VeriVox (0.497% EER), DocuSync (24/24 pytest), Open Video Studio.">
+    <meta property="og:url" content="https://ahsankhizar.me">
     <meta property="og:type" content="website">
-    
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:site" content="@ahsanbuildsai">
+    <meta name="twitter:title" content="Ahsan Khizar — Applied AI &amp; Python Backend Engineer">
+    <meta name="twitter:description" content="Applied AI &amp; Python Backend Engineer building production FastAPI backends, PyTorch audio/vision ML, and human-in-the-loop MCP agents.">
+
+    <!-- Structured Data (JSON-LD for Google & AI Search Engines) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Ahsan Khizar",
+      "url": "https://ahsankhizar.me",
+      "jobTitle": "Applied AI & Python Backend Engineer",
+      "description": "Applied AI & Python Backend Engineer specializing in FastAPI, PyTorch, LLM Agents, and Model Context Protocol (MCP). Built VeriVox (0.497% EER audio deepfake detection), DocuSync (PR-to-Notion LLM agent), Open Video Studio, and Karobar Saathi.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Taxila",
+        "addressCountry": "PK"
+      },
+      "sameAs": [
+        "https://ahsankhizar.me",
+        "https://github.com/ahsankhizar5",
+        "https://www.linkedin.com/in/ahsankhizar/",
+        "https://huggingface.co/ahsankhizar",
+        "https://www.kaggle.com/ahsankhizar1",
+        "https://x.com/ahsanbuildsai"
+      ],
+      "knowsAbout": [
+        "Applied AI",
+        "Python",
+        "FastAPI",
+        "PyTorch",
+        "LLM Agents",
+        "Model Context Protocol (MCP)",
+        "Audio Deepfake Detection",
+        "PostgreSQL",
+        "Docker",
+        "Next.js",
+        "TypeScript"
+      ]
+    }
+    </script>
+
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background: #9470db;
             min-height: 100vh;
             display: flex;
             align-items: center;
             justify-content: center;
-            color: white;
+            padding: 24px;
+            color: #23173d;
         }
-        .container {
-            text-align: center;
-            padding: 40px;
-            background: rgba(255, 255, 255, 0.1);
-            backdrop-filter: blur(10px);
-            border-radius: 20px;
-            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
-            max-width: 600px;
+        .card {
+            width: 100%;
+            max-width: 680px;
+            background: #fff5d9;
+            border-radius: 24px;
+            padding: 44px 40px;
+            box-shadow: 0 24px 60px rgba(35, 23, 61, 0.25);
         }
-        h1 { font-size: 3em; margin-bottom: 20px; }
-        .subtitle { font-size: 1.3em; margin-bottom: 30px; opacity: 0.9; }
-        .buttons { display: flex; gap: 15px; justify-content: center; flex-wrap: wrap; }
-        .btn {
-            padding: 15px 30px;
-            background: white;
-            color: #667eea;
-            text-decoration: none;
-            border-radius: 50px;
-            font-weight: bold;
-            transition: transform 0.3s, box-shadow 0.3s;
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #23173d;
+            color: #fff5d9;
+            font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 0.04em;
+            padding: 7px 14px;
+            border-radius: 999px;
+            margin-bottom: 20px;
         }
-        .btn:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        .dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #e72548;
+            display: inline-block;
         }
-        .stats {
-            margin-top: 40px;
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 900;
+            letter-spacing: -0.03em;
+            color: #23173d;
+            margin-bottom: 8px;
+        }
+        .role {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: #e72548;
+            margin-bottom: 16px;
+        }
+        .summary {
+            font-size: 1rem;
+            line-height: 1.6;
+            color: #3c2c61;
+            margin-bottom: 28px;
+        }
+        .proof-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+            gap: 12px;
+            margin-bottom: 28px;
+        }
+        .proof {
+            background: rgba(148, 112, 219, 0.14);
+            border: 1px solid rgba(35, 23, 61, 0.1);
+            border-radius: 14px;
+            padding: 14px 16px;
+        }
+        .proof-val {
+            font-size: 1.05rem;
+            font-weight: 800;
+            color: #23173d;
+            margin-bottom: 4px;
+        }
+        .proof-lbl {
+            font-size: 0.82rem;
+            color: #3c2c61;
+            font-weight: 600;
+        }
+        .buttons {
             display: flex;
-            gap: 30px;
-            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
         }
-        .stat { text-align: center; }
-        .stat-number { font-size: 2.5em; font-weight: bold; }
-        .stat-label { opacity: 0.8; font-size: 0.9em; }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px 20px;
+            border-radius: 12px;
+            font-size: 0.92rem;
+            font-weight: 700;
+            text-decoration: none;
+            transition: transform 0.18s ease, opacity 0.18s ease;
+        }
+        .btn:hover { transform: translateY(-2px); opacity: 0.94; }
+        .btn-primary { background: #e72548; color: #fff5d9; }
+        .btn-dark { background: #23173d; color: #fff5d9; }
+        .btn-outline {
+            background: transparent;
+            color: #23173d;
+            border: 1.5px solid rgba(35, 23, 61, 0.28);
+        }
     </style>
 </head>
 <body>
-    <div class="container">
-        <h1>👋 Ahsan Khizar</h1>
-        <p class="subtitle">Full-Stack Developer | 3D Graphics Engineer | Multi-Platform Specialist</p>
-        
+    <main class="card">
+        <div class="badge"><span class="dot"></span> Open to Applied AI &amp; Python Backend Roles</div>
+        <h1>Ahsan Khizar</h1>
+        <p class="role">Applied AI &amp; Python Backend Engineer</p>
+        <p class="summary">
+            Building production Python backends (FastAPI, PostgreSQL, Docker), PyTorch audio &amp; vision ML systems, and human-in-the-loop LLM / MCP agents. Top 20 Global AI Hackathon &middot; 8-Year PEEF Merit Scholar.
+        </p>
+
+        <div class="proof-grid">
+            <div class="proof">
+                <div class="proof-val">VeriVox &middot; 0.497% EER</div>
+                <div class="proof-lbl">Audio Deepfake Detection &middot; 4th PINTECH '26</div>
+            </div>
+            <div class="proof">
+                <div class="proof-val">DocuSync &middot; 24/24 pytest</div>
+                <div class="proof-lbl">Signed GitHub PR-to-Notion LLM Agent</div>
+            </div>
+            <div class="proof">
+                <div class="proof-val">Open Video Studio</div>
+                <div class="proof-lbl">Agentic MCP Video Automation &amp; Self-QA</div>
+            </div>
+        </div>
+
         <div class="buttons">
-            <a href="https://github.com/ahsankhizar5" class="btn">GitHub Profile</a>
-            <a href="https://ahsankhizar.vercel.app/" class="btn">Portfolio</a>
-            <a href="https://www.linkedin.com/in/ahsankhizar/" class="btn">LinkedIn</a>
+            <a href="https://ahsankhizar.me" class="btn btn-primary">Portfolio &middot; ahsankhizar.me &nearr;</a>
+            <a href="https://github.com/ahsankhizar5" class="btn btn-dark">GitHub</a>
+            <a href="https://www.linkedin.com/in/ahsankhizar/" class="btn btn-outline">LinkedIn</a>
+            <a href="https://huggingface.co/ahsankhizar" class="btn btn-outline">Hugging Face</a>
+            <a href="https://www.kaggle.com/ahsankhizar1" class="btn btn-outline">Kaggle</a>
         </div>
-        
-        <div class="stats">
-            <div class="stat">
-                <div class="stat-number">35+</div>
-                <div class="stat-label">Repositories</div>
-            </div>
-            <div class="stat">
-                <div class="stat-number">193</div>
-                <div class="stat-label">Contributions</div>
-            </div>
-            <div class="stat">
-                <div class="stat-number">5+</div>
-                <div class="stat-label">Technologies</div>
-            </div>
-        </div>
-    </div>
-    
-    <!-- Google Analytics (optional - add your tracking ID) -->
-    <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=YOUR-GA-ID"></script> -->
+    </main>
 </body>
 </html>
